@@ -1,0 +1,7 @@
+make.fun 建活任务：The 2027 Chaos Forecast Open（slug u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b，$2，1 个获奖位，截止 2026-12-08 01:25 北京时间）。
+
+写一句不超过 140 字符的原创预报：2027 年经济危机有多混乱——一个具体场景、一个数字、一句人在事发时会脱口而出的话。评委按生动、具体、可信、好记两两对比。
+
+交付：main.py（运行时把胜出句写进 /output/entry.txt，确定性输出，无随机/时间/网络）、README.md（三枚 make.fun 徽章，owner Ldz177，不写参赛句本身）、LICENSE（MIT）、.makefun/owner.json、prompt.txt。
+
+质量关：先写至少 10 条候选句打分比较，再迭代打败胜出者；本地跑两次 main.py 验证输出字节一致、1-140 字符、单行；main.py 须在两条以上不同消息里写或改过；会话至少 5 个带文本的 assistant 回合。
